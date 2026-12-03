@@ -1,5 +1,5 @@
 {
-  "dicek_pada": "2026-11-30",
+  "dicek_pada": "2026-12-03",
   "dicek": ["ANTM", "BEST", "DEWA", "DMAS", "DSSA", "ELSA", "ISSP", "KIJA", "NRCA", "POWR", "PWON", "RAJA", "SSIA", "VICI", "NCKL"],
   "narasi": {
     "ANTM": "Kinerja membaik: laba sembilan bulan naik 46% dan penjualan emas naik. Namun harga emas dunia yang melemah membuat investor asing menjual bersih.",
@@ -7,16 +7,18 @@
     "DEWA": "Belum terbukti: laba naik tajam, tetapi analis memangkas target harga karena biaya naik dan ketidakpastian tambang emas Gayo.",
     "DSSA": "Memburuk dari sisi regulator: denda OJK masih tercatat berlaku. Berita terbaru hanya soal jumlah pemegang saham yang bertambah.",
     "ISSP": "Membaik: perusahaan merancang buyback saham hingga Rp150 miliar.",
-    "KIJA": "Memburuk: laba sembilan bulan turun 38% dan marketing sales baru sekitar 40% target setahun, walau pendapatan naik.",
+    "KIJA": "Memburuk: laba sembilan bulan turun 38% dan marketing sales baru sekitar 40% target setahun; upaya menarik investor ke Kendal belum terlihat hasilnya.",
     "NRCA": "Belum terbukti: berita yang ada hanya induk usaha SSIA menambah saham NRCA, belum ada kabar kinerja baru.",
     "POWR": "Membaik: laba sampai September naik 23,7% dan perusahaan membagikan dividen interim.",
-    "PWON": "Memburuk: laba sembilan bulan turun sekitar 24% walau pendapatan naik tipis.",
     "RAJA": "Belum terbukti: perusahaan berekspansi lewat akuisisi dan pembiayaan baru, tetapi sahamnya dikeluarkan dari indeks MSCI Small Cap.",
     "SSIA": "Membaik: pendapatan sampai September naik 44,7% dan laba melonjak.",
     "VICI": "Memburuk: pengendali menjual sebagian sahamnya pada Oktober, dan belum ada berita baru dalam 30 hari terakhir.",
-    "NCKL": "Membaik: pendapatan dan laba sembilan bulan naik, dan perusahaan menegaskan tidak terkait kasus kebakaran hutan di Singapura."
+    "NCKL": "Membaik: pendapatan dan laba sembilan bulan naik, dan perusahaan menegaskan tidak terkait kasus kebakaran hutan di Singapura.",
+    "ELSA": "Membaik: perusahaan melanjutkan buyback saham hingga Rp84,5 miliar sampai Februari 2027."
   },
   "berita": [
+    {"kode":"ELSA","tanggal":"2026-11-20","judul":"Elnusa melanjutkan pembelian kembali saham hingga Rp84,5 miliar sampai Februari 2027","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261120/192/2023018/elnusa-elsa-lanjutkan-buyback-saham-rp845-miliar-hingga-februari-2027","dampak":"Positif"},
+    {"kode":"KIJA","tanggal":"2026-11-20","judul":"Jababeka menjalankan strategi menarik investor baru ke kawasan industri Seafer Kendal","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261120/192/2023070/jurus-jababeka-kija-gaet-investor-ke-kawasan-industri-seafer-kendal","dampak":"Netral"},
     {"kode":"ANTM","tanggal":"2026-11-18","judul":"Investor asing mencatat jual bersih sekitar Rp19,8 miliar saham ANTM saat harga emas dunia mendekati titik terendah setahun","sumber":"KabarBursa","url":"https://www.kabarbursa.com/market-hari-ini/harga-emas-dunia-terendah-hari-ini-asing-lepas-rp1980-miliar-saham-antm","dampak":"Netral"},
     {"kode":"DEWA","tanggal":"2026-11-16","judul":"Laba sembilan bulan naik 114,55% menjadi Rp513,08 miliar, tetapi Mirae Asset memangkas target harga dari Rp650 ke Rp280 karena biaya naik dan ketidakpastian tambang emas Gayo","sumber":"Kontan","url":"https://insight.kontan.co.id/news/prospek-darma-henwa-dewa-positif-tantangan-biaya-dan-tambang-emas-gayo-membayangi","dampak":"Waspada"},
     {"kode":"ANTM","tanggal":"2026-11-16","judul":"Penjualan emas sembilan bulan naik sekitar 17% menjadi Rp68,4 triliun, dengan nikel menjadi pendorong utama laba usaha","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/penjualan-emas-sumbang-rp684-triliun-ke-pendapatan-antam","dampak":"Positif"},
@@ -37,7 +39,6 @@
     {"kode":"ISSP","tanggal":"2026-11-05","judul":"Merancang buyback saham senilai maksimal Rp150 miliar; harga saham naik 5,9%","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261105/192/2018741/steel-pipe-industry-rancang-buyback-rp150-miliar-saham-issp-naik-59","dampak":"Positif"},
     {"kode":"NCKL","tanggal":"2026-11-03","judul":"Harga saham naik tipis 0,69%, tetapi dorongan kenaikannya dinilai melemah","sumber":"Journalarta","url":"https://journalarta.com/news/2026/11/03/analisis-saham-nckl-menguat-0-69-momentum-melemah/","dampak":"Netral"},
     {"kode":"SSIA","tanggal":"2026-11-03","judul":"Pendapatan sampai September 2026 naik 44,7% menjadi Rp4,81 triliun dan laba bersih melonjak","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/ssia-catat-pendapatan-rp481-triliun-hingga-september-2026","dampak":"Positif"},
-    {"kode":"PWON","tanggal":"2026-11-02","judul":"Laba bersih Januari-September 2026 turun sekitar 24% menjadi Rp1,33 triliun walau pendapatan naik 2%","sumber":"Kontan","url":"https://investasi.kontan.co.id/news/laba-pakuwon-jati-pwon-turun-kala-pendapatan-naik-per-kuartal-iii-2026","dampak":"Waspada"},
     {"kode":"DSSA","tanggal":"2026-10-19","judul":"Manajemen menanggapi denda dari OJK dan menyatakan kondisi keuangan tetap aman","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261019/192/2013820/dssa-buka-suara-usai-kena-denda-ojk-klaim-keuangan-aman","dampak":"Bahaya","berlaku":true},
     {"kode":"VICI","tanggal":"2026-10-13","judul":"Pengendali (Sukses Sejati Sejahtera) menjual 402,48 juta saham di Rp750 pada 9 Oktober 2026; kepemilikannya turun dari 84,95% menjadi 78,95%","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/sukses-sejati-sejahtera-kurangi-kepemilikan-saham-vici","dampak":"Bahaya"}
   ]
