@@ -1,8 +1,9 @@
 name: Harga harian
 
 on:
-  schedule:
-    - cron: "7 10 * * 1-5"   # 17.07 WIB, Senin-Jumat (menit :07 supaya tidak antre di menit :00)
+  # DIJEDA SEMENTARA (10 Des 2026) - hapus tanda # di baris schedule & cron untuk menyalakan lagi
+  # schedule:
+  #   - cron: "7 10 * * 1-5"   # 17.07 WIB, Senin-Jumat (menit :07 supaya tidak antre di menit :00)
   workflow_dispatch: {}       # bisa dijalankan manual dari tab Actions
 
 permissions:
