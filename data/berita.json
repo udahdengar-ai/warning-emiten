@@ -1,39 +1,204 @@
 {
-  "dicek_pada": "2026-12-07",
-  "dicek": ["ANTM", "BEST", "DEWA", "DMAS", "DSSA", "ELSA", "ISSP", "KIJA", "NRCA", "POWR", "PWON", "RAJA", "SSIA", "VICI", "NCKL"],
+  "dicek_pada": "2026-12-10",
+  "dicek": [
+    "ANTM",
+    "BEST",
+    "DEWA",
+    "DMAS",
+    "DSSA",
+    "ELSA",
+    "ISSP",
+    "KIJA",
+    "NRCA",
+    "POWR",
+    "PWON",
+    "RAJA",
+    "SSIA",
+    "VICI",
+    "NCKL"
+  ],
   "narasi": {
-    "ANTM": "Kinerja membaik: laba sembilan bulan naik 46% dan penjualan emas naik. Namun harga emas dunia yang melemah membuat investor asing menjual bersih.",
+    "ANTM": "Membaik: laba sembilan bulan naik 46%, dan setelah sempat dijual, investor asing kembali membeli bersih saham ANTM awal Desember.",
     "DEWA": "Belum terbukti: laba naik tajam, tetapi analis memangkas target harga karena biaya naik dan ketidakpastian tambang emas Gayo.",
-    "DSSA": "Memburuk dari sisi regulator: denda OJK masih tercatat berlaku. Berita terbaru hanya soal jumlah pemegang saham yang bertambah.",
-    "KIJA": "Belum terbukti: laba sembilan bulan turun 38%, tetapi tahap pertama Bizpark di Cikarang terjual habis dan perusahaan aktif menarik investor ke Kendal.",
+    "DSSA": "Memburuk dari sisi regulator: denda OJK masih tercatat berlaku. Berita terbaru netral, yaitu penarikan saham treasuri dan bertambahnya jumlah pemegang saham.",
+    "KIJA": "Belum terbukti: penjualan lahan Bizpark di Cikarang laris dan perusahaan aktif menarik investor ke Kendal, tetapi belum ada kabar kinerja keuangan baru dalam 30 hari terakhir.",
     "NRCA": "Belum terbukti: berita yang ada hanya induk usaha SSIA menambah saham NRCA, belum ada kabar kinerja baru.",
     "POWR": "Membaik: laba sampai September naik 23,7% dan perusahaan membagikan dividen interim.",
-    "RAJA": "Belum terbukti: perusahaan berekspansi lewat akuisisi dan pembiayaan baru, tetapi sahamnya dikeluarkan dari indeks MSCI Small Cap.",
+    "RAJA": "Belum terbukti: harga saham sempat melonjak dan perusahaan mendapat pembiayaan baru, tetapi sahamnya dikeluarkan dari indeks MSCI Small Cap.",
     "VICI": "Belum terbukti: pengendali menjual sebagian sahamnya pada Oktober, tetapi perusahaan kini membagikan dividen interim Rp7,7 per saham.",
     "NCKL": "Membaik: pendapatan dan laba sembilan bulan naik berkat produksi yang lebih tinggi.",
     "ELSA": "Membaik: perusahaan melanjutkan buyback saham hingga Rp84,5 miliar sampai Februari 2027.",
-    "PWON": "Belum terbukti: saham masuk indeks LQ45 dan harganya mulai naik, tetapi belum ada kabar kinerja baru dalam 30 hari terakhir."
+    "PWON": "Belum terbukti: saham masuk LQ45 dan bisnis hotel disebut membaik, tetapi belum ada angka kinerja baru dalam 30 hari terakhir."
   },
   "berita": [
-    {"kode":"KIJA","tanggal":"2026-12-01","judul":"Tahap pertama Jababeka Bizpark di Cikarang terjual habis, perusahaan mulai memasarkan tahap kedua","sumber":"Kontan","url":"https://industri.kontan.co.id/news/laris-manis-jababeka-kija-kembali-kembangkan-kawasan-bizpark-di-cikarang","dampak":"Positif"},
-    {"kode":"PWON","tanggal":"2026-11-25","judul":"Saham Pakuwon Jati masuk indeks LQ45 dan harganya mulai naik","sumber":"Kontan","url":"https://insight.kontan.co.id/news/saham-pwon-melaju-setelah-masuk-lq45-simak-prospek-kinerja-dan-ekspansinya","dampak":"Netral"},
-    {"kode":"VICI","tanggal":"2026-11-24","judul":"Membagikan dividen interim 2026 sebesar Rp51,65 miliar atau Rp7,7 per saham, dibayar 16 Desember 2026","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/vici-bagi-dividen-interim-rp77-per-saham","dampak":"Positif"},
-    {"kode":"ELSA","tanggal":"2026-11-20","judul":"Elnusa melanjutkan pembelian kembali saham hingga Rp84,5 miliar sampai Februari 2027","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261120/192/2023018/elnusa-elsa-lanjutkan-buyback-saham-rp845-miliar-hingga-februari-2027","dampak":"Positif"},
-    {"kode":"KIJA","tanggal":"2026-11-20","judul":"Jababeka menjalankan strategi menarik investor baru ke kawasan industri Seafer Kendal","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261120/192/2023070/jurus-jababeka-kija-gaet-investor-ke-kawasan-industri-seafer-kendal","dampak":"Netral"},
-    {"kode":"ANTM","tanggal":"2026-11-18","judul":"Investor asing mencatat jual bersih sekitar Rp19,8 miliar saham ANTM saat harga emas dunia mendekati titik terendah setahun","sumber":"KabarBursa","url":"https://www.kabarbursa.com/market-hari-ini/harga-emas-dunia-terendah-hari-ini-asing-lepas-rp1980-miliar-saham-antm","dampak":"Netral"},
-    {"kode":"DEWA","tanggal":"2026-11-16","judul":"Laba sembilan bulan naik 114,55% menjadi Rp513,08 miliar, tetapi Mirae Asset memangkas target harga dari Rp650 ke Rp280 karena biaya naik dan ketidakpastian tambang emas Gayo","sumber":"Kontan","url":"https://insight.kontan.co.id/news/prospek-darma-henwa-dewa-positif-tantangan-biaya-dan-tambang-emas-gayo-membayangi","dampak":"Waspada"},
-    {"kode":"ANTM","tanggal":"2026-11-16","judul":"Penjualan emas sembilan bulan naik sekitar 17% menjadi Rp68,4 triliun, dengan nikel menjadi pendorong utama laba usaha","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/penjualan-emas-sumbang-rp684-triliun-ke-pendapatan-antam","dampak":"Positif"},
-    {"kode":"ANTM","tanggal":"2026-11-16","judul":"Laba bersih sembilan bulan naik 46% menjadi Rp9,7 triliun; perusahaan menyiapkan belanja modal 2027 untuk hilirisasi nikel, emas, dan alumina","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/antam-siapkan-investasi-strategis-untuk-perkuat-bisnis-mineral","dampak":"Positif"},
-    {"kode":"NCKL","tanggal":"2026-11-16","judul":"Pendapatan sembilan bulan 2026 naik 19,9% menjadi Rp26,87 triliun dan laba bersih naik 34,8% menjadi Rp8,69 triliun","sumber":"Kontan","url":"https://insight.kontan.co.id/news/nckl-bertumpu-pada-kenaikan-produksi-dan-efisiensi-biaya","dampak":"Positif"},
-    {"kode":"POWR","tanggal":"2026-11-13","judul":"Membagikan dividen interim 2026 sebesar US$27,85 juta (sekitar Rp502,92 miliar), atau Rp31,28 per saham","sumber":"Kontan","url":"https://insight.kontan.co.id/news/cikarang-listrindo-powr-sebar-dividen-interim-senilai-rp-50292-miliar","dampak":"Positif"},
-    {"kode":"RAJA","tanggal":"2026-11-12","judul":"Dikeluarkan dari indeks MSCI Small Cap","sumber":"Databoks Katadata","url":"https://databoks.katadata.co.id/pasar/statistik/6af58b917ad19/ihsg-menguat-usai-pengunduran-diri-gibran-dan-pengumuman-msci-kamis-12-november-2026","dampak":"Waspada"},
-    {"kode":"POWR","tanggal":"2026-11-12","judul":"Laba sampai September 2026 naik 23,7% bersamaan dengan pengumuman dividen interim Rp502,92 miliar","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261112/192/2020864/powr-bagi-dividen-rp50292-miliar-laba-naik-237-hingga-september-2026","dampak":"Positif"},
-    {"kode":"DSSA","tanggal":"2026-11-12","judul":"Jumlah pemegang saham bertambah pesat sepanjang 2026, tetapi porsi saham publik belum tentu ikut naik","sumber":"Kontan","url":"https://insight.kontan.co.id/news/jumlah-pemegang-saham-dssa-bertambah-tapi-free-float-tak-selalu-ikut-naik","dampak":"Netral"},
-    {"kode":"NRCA","tanggal":"2026-11-11","judul":"Induk usaha SSIA membeli 14 juta saham NRCA di harga Rp390 per saham (sekitar Rp5,46 miliar) pada 9 November 2026","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/surya-semesta-internusa-ssia-borong-saham-nrca","dampak":"Netral"},
-    {"kode":"RAJA","tanggal":"2026-11-10","judul":"Mendapat fasilitas pembiayaan syariah maksimal Rp250 miliar dari Maybank Indonesia untuk modal kerja","sumber":"Kontan","url":"https://insight.kontan.co.id/news/perkuat-modal-kerja-raja-raih-pembiayaan-rp-250-miliar","dampak":"Netral"},
-    {"kode":"RAJA","tanggal":"2026-11-09","judul":"Anak usaha membeli 90% saham Kapalindo Nusantara Jaya untuk memperluas bisnis migas","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261109/192/2019665/raja-akuisisi-90-saham-kapalindo-nusantara-jaya-perluas-bisnis-migas","dampak":"Netral"},
-    {"kode":"KIJA","tanggal":"2026-11-07","judul":"Laba bersih sembilan bulan turun 38% menjadi Rp391,7 miliar akibat biaya sekali waktu dari refinancing utang, meski pendapatan naik 16%","sumber":"KabarBursa","url":"https://www.kabarbursa.com/market-hari-ini/laba-kija-cuma-rp3917-miliar-meski-raup-pendapatan-rp425-triliun-kuartal-iii","dampak":"Waspada"},
-    {"kode":"DSSA","tanggal":"2026-10-19","judul":"Manajemen menanggapi denda dari OJK dan menyatakan kondisi keuangan tetap aman","sumber":"Bisnis.com","url":"https://market.bisnis.com/read/20261019/192/2013820/dssa-buka-suara-usai-kena-denda-ojk-klaim-keuangan-aman","dampak":"Bahaya","berlaku":true},
-    {"kode":"VICI","tanggal":"2026-10-13","judul":"Pengendali (Sukses Sejati Sejahtera) menjual 402,48 juta saham di Rp750 pada 9 Oktober 2026; kepemilikannya turun dari 84,95% menjadi 78,95%","sumber":"BCA Sekuritas / IQPlus","url":"https://bcasekuritas.co.id/latest-news/news/sukses-sejati-sejahtera-kurangi-kepemilikan-saham-vici","dampak":"Bahaya"}
+    {
+      "kode": "ANTM",
+      "tanggal": "2026-12-07",
+      "judul": "Investor asing membeli bersih saham ANTM sekitar Rp13,1 miliar di tengah kabar rencana pemangkasan bea ekspor emas",
+      "sumber": "KabarBursa",
+      "url": "https://www.kabarbursa.com/market-hari-ini/asing-borong-antm-rp1310-miliar-isu-bea-ekspor-emas-menguat",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "PWON",
+      "tanggal": "2026-12-05",
+      "judul": "Pakuwon memperkirakan bisnis hotel menyumbang sekitar 22% pendapatan pada kuartal IV 2026 setelah kinerjanya membaik",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/pakuwon-jati-pwon-mengandalkan-bisnis-hotel",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "DSSA",
+      "tanggal": "2026-12-02",
+      "judul": "Menarik sekitar 3,85 miliar saham treasuri (sekitar 2%), sehingga jumlah saham beredar berkurang",
+      "sumber": "Ajaib",
+      "url": "https://ajaib.co.id/belajar/berita/dssa-tarik-385-miliar-saham-treasuri-jumlah-saham-beredar-berkurang-2",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "KIJA",
+      "tanggal": "2026-12-01",
+      "judul": "Tahap pertama Jababeka Bizpark di Cikarang terjual habis, perusahaan mulai memasarkan tahap kedua",
+      "sumber": "Kontan",
+      "url": "https://industri.kontan.co.id/news/laris-manis-jababeka-kija-kembali-kembangkan-kawasan-bizpark-di-cikarang",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "RAJA",
+      "tanggal": "2026-12-01",
+      "judul": "Saham RAJA melonjak 17% ke Rp515 dengan volume transaksi sekitar tiga kali rata-rata",
+      "sumber": "Journalarta",
+      "url": "https://journalarta.com/news/2026/12/01/saham-rukun-raharja-tbk-melesat-1705-ke-rp515-pada-penutupan/",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "PWON",
+      "tanggal": "2026-11-25",
+      "judul": "Saham Pakuwon Jati masuk indeks LQ45 dan harganya mulai naik",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/saham-pwon-melaju-setelah-masuk-lq45-simak-prospek-kinerja-dan-ekspansinya",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "VICI",
+      "tanggal": "2026-11-24",
+      "judul": "Membagikan dividen interim 2026 sebesar Rp51,65 miliar atau Rp7,7 per saham, dibayar 16 Desember 2026",
+      "sumber": "BCA Sekuritas / IQPlus",
+      "url": "https://bcasekuritas.co.id/latest-news/news/vici-bagi-dividen-interim-rp77-per-saham",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "ELSA",
+      "tanggal": "2026-11-20",
+      "judul": "Elnusa melanjutkan pembelian kembali saham hingga Rp84,5 miliar sampai Februari 2027",
+      "sumber": "Bisnis.com",
+      "url": "https://market.bisnis.com/read/20261120/192/2023018/elnusa-elsa-lanjutkan-buyback-saham-rp845-miliar-hingga-februari-2027",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "KIJA",
+      "tanggal": "2026-11-20",
+      "judul": "Jababeka menjalankan strategi menarik investor baru ke kawasan industri Seafer Kendal",
+      "sumber": "Bisnis.com",
+      "url": "https://market.bisnis.com/read/20261120/192/2023070/jurus-jababeka-kija-gaet-investor-ke-kawasan-industri-seafer-kendal",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "ANTM",
+      "tanggal": "2026-11-18",
+      "judul": "Investor asing mencatat jual bersih sekitar Rp19,8 miliar saham ANTM saat harga emas dunia mendekati titik terendah setahun",
+      "sumber": "KabarBursa",
+      "url": "https://www.kabarbursa.com/market-hari-ini/harga-emas-dunia-terendah-hari-ini-asing-lepas-rp1980-miliar-saham-antm",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "DEWA",
+      "tanggal": "2026-11-16",
+      "judul": "Laba sembilan bulan naik 114,55% menjadi Rp513,08 miliar, tetapi Mirae Asset memangkas target harga dari Rp650 ke Rp280 karena biaya naik dan ketidakpastian tambang emas Gayo",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/prospek-darma-henwa-dewa-positif-tantangan-biaya-dan-tambang-emas-gayo-membayangi",
+      "dampak": "Waspada"
+    },
+    {
+      "kode": "ANTM",
+      "tanggal": "2026-11-16",
+      "judul": "Laba bersih sembilan bulan naik 46% menjadi Rp9,7 triliun; perusahaan menyiapkan belanja modal 2027 untuk hilirisasi nikel, emas, dan alumina",
+      "sumber": "BCA Sekuritas / IQPlus",
+      "url": "https://bcasekuritas.co.id/latest-news/news/antam-siapkan-investasi-strategis-untuk-perkuat-bisnis-mineral",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "NCKL",
+      "tanggal": "2026-11-16",
+      "judul": "Pendapatan sembilan bulan 2026 naik 19,9% menjadi Rp26,87 triliun dan laba bersih naik 34,8% menjadi Rp8,69 triliun",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/nckl-bertumpu-pada-kenaikan-produksi-dan-efisiensi-biaya",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "POWR",
+      "tanggal": "2026-11-13",
+      "judul": "Membagikan dividen interim 2026 sebesar US$27,85 juta (sekitar Rp502,92 miliar), atau Rp31,28 per saham",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/cikarang-listrindo-powr-sebar-dividen-interim-senilai-rp-50292-miliar",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "RAJA",
+      "tanggal": "2026-11-12",
+      "judul": "Dikeluarkan dari indeks MSCI Small Cap",
+      "sumber": "Databoks Katadata",
+      "url": "https://databoks.katadata.co.id/pasar/statistik/6af58b917ad19/ihsg-menguat-usai-pengunduran-diri-gibran-dan-pengumuman-msci-kamis-12-november-2026",
+      "dampak": "Waspada"
+    },
+    {
+      "kode": "POWR",
+      "tanggal": "2026-11-12",
+      "judul": "Laba sampai September 2026 naik 23,7% bersamaan dengan pengumuman dividen interim Rp502,92 miliar",
+      "sumber": "Bisnis.com",
+      "url": "https://market.bisnis.com/read/20261112/192/2020864/powr-bagi-dividen-rp50292-miliar-laba-naik-237-hingga-september-2026",
+      "dampak": "Positif"
+    },
+    {
+      "kode": "DSSA",
+      "tanggal": "2026-11-12",
+      "judul": "Jumlah pemegang saham bertambah pesat sepanjang 2026, tetapi porsi saham publik belum tentu ikut naik",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/jumlah-pemegang-saham-dssa-bertambah-tapi-free-float-tak-selalu-ikut-naik",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "NRCA",
+      "tanggal": "2026-11-11",
+      "judul": "Induk usaha SSIA membeli 14 juta saham NRCA di harga Rp390 per saham (sekitar Rp5,46 miliar) pada 9 November 2026",
+      "sumber": "BCA Sekuritas / IQPlus",
+      "url": "https://bcasekuritas.co.id/latest-news/news/surya-semesta-internusa-ssia-borong-saham-nrca",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "RAJA",
+      "tanggal": "2026-11-10",
+      "judul": "Mendapat fasilitas pembiayaan syariah maksimal Rp250 miliar dari Maybank Indonesia untuk modal kerja",
+      "sumber": "Kontan",
+      "url": "https://insight.kontan.co.id/news/perkuat-modal-kerja-raja-raih-pembiayaan-rp-250-miliar",
+      "dampak": "Netral"
+    },
+    {
+      "kode": "DSSA",
+      "tanggal": "2026-10-19",
+      "judul": "Manajemen menanggapi denda dari OJK dan menyatakan kondisi keuangan tetap aman",
+      "sumber": "Bisnis.com",
+      "url": "https://market.bisnis.com/read/20261019/192/2013820/dssa-buka-suara-usai-kena-denda-ojk-klaim-keuangan-aman",
+      "dampak": "Bahaya",
+      "berlaku": true
+    },
+    {
+      "kode": "VICI",
+      "tanggal": "2026-10-13",
+      "judul": "Pengendali (Sukses Sejati Sejahtera) menjual 402,48 juta saham di Rp750 pada 9 Oktober 2026; kepemilikannya turun dari 84,95% menjadi 78,95%",
+      "sumber": "BCA Sekuritas / IQPlus",
+      "url": "https://bcasekuritas.co.id/latest-news/news/sukses-sejati-sejahtera-kurangi-kepemilikan-saham-vici",
+      "dampak": "Bahaya"
+    }
   ]
 }
